@@ -1,0 +1,6 @@
+{
+  "name": "毛孩暖暖窩｜動物認養小站",
+  "description": "用愛終結流浪，認識等待被愛的狗狗與貓咪，瀏覽毛孩日常照片輪播並線上預約認養見面。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
